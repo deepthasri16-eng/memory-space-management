@@ -1,0 +1,6 @@
+{
+  "name": "SpaceGuard",
+  "description": "Smart storage monitoring dashboard with disk & RAM tracking, folder limits, growth spike detection, storage-full prediction, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
